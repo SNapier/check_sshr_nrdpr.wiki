@@ -4,3 +4,6 @@ Agent-less monitoring plugin for NagiosXI that uses a single Windows_SSH service
 
 ![SSHR-NRDPR Workflow](https://github.com/SNapier/check_sshr_nrdpr/blob/main/wikifiles/images/check_sshr_nrdpr-flow.PNG)
 
+## NagiosXI Unconfigured Objects
+On first execution the response service checks will appear in the Unconfigured Objects Wizard Queue
+
