@@ -6,4 +6,4 @@ Agent-less monitoring plugin for NagiosXI that uses a single Windows_SSH service
 
 ## NagiosXI Unconfigured Objects
 On first execution the response service checks will appear in the Unconfigured Objects Wizard Queue
-
+![SSHR_NRDPR Unconfigured Objects](sshr_nrdpr_nrdp_unconfigured.PNG)
